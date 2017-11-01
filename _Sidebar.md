@@ -1,0 +1,3 @@
+- [Structure](#structure)
+- [Behaviour](#behaviour)
+- [Reference](#reference)
